@@ -1,6 +1,5 @@
  
-<h1 align="center">Hi 👋, I'm Taha Efe Akbaş</h1>
-<h3 align="center">A passionate frontend developer from Türkiye</h3>
+<h1 align="center"> I'm Taha Efe Akbaş</h1>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
